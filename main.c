@@ -1,4 +1,3 @@
-//############## LLM Generated Code Begins ##############
 // main.c  (fixed)
 // Compile: gcc -O2 -std=c11 -pthread main.c -o bakery
 #define _POSIX_C_SOURCE 200809L
@@ -393,4 +392,3 @@ int main(void) {
     free(cust); free(arr);
     return 0;
 }
-//############## LLM Generated Code Ends ################
